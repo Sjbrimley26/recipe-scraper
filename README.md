@@ -55,6 +55,12 @@ not log in, bypass paywalls, or fetch anything robots disallows.
 
 Categories: produce, dairy, meat, seafood, baking, spice, pantry, frozen, beverage, other.
 
+## Labels
+
+Ingredient labels for the model comparison (`labels/ingredient_labels_draft.csv`, 320 names): a draft pass
+(Claude), an independent second pass by a different model family (deepseek-v4.1-flash) from the name alone,
+then human adjudication of the 9 rows where the two disagree (`labels/disagreements.csv`).
+
 ## Results
 
 _Placeholder: model comparison on the labelled ingredient names (rules-only vs candidate local models) goes here once
