@@ -282,7 +282,7 @@ frozen waffles,frozen,frozen,
 white wine,beverage,beverage,
 red wine,beverage,beverage,
 beer,beverage,beverage,
-chicken bouillon,beverage,pantry,
+chicken bouillon,beverage,pantry,pantry
 orange juice,beverage,beverage,
 lemon juice,beverage,beverage,
 lime juice,beverage,beverage,
@@ -305,17 +305,17 @@ toothpicks,other,other,
 cooking spray,other,other,
 parchment paper,other,other,
 food coloring,other,other,
-liquid smoke,other,pantry,
-msg,other,spice,
-nutritional yeast,other,pantry,
-seaweed,other,pantry,
+liquid smoke,other,pantry,pantry
+msg,other,spice,spice
+nutritional yeast,other,pantry,pantry
+seaweed,other,pantry,pantry
 tofu,other,other,
 tempeh,other,other,
 kimchi,other,other,
-miso paste,other,pantry,
+miso paste,other,pantry,pantry
 wonton wrappers,other,other,
-rice paper,other,pantry,
+rice paper,other,pantry,pantry
 protein powder,other,other,
-baking chocolate,other,baking,
-cooking wine,other,pantry,
+baking chocolate,other,baking,baking
+cooking wine,other,pantry,pantry
 ice,other,other,
